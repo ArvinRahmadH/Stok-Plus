@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421654788657",
+    "project_id": "smart-inventory-app-1d810",
+    "storage_bucket": "smart-inventory-app-1d810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421654788657:android:d4c42051854a97f0393310",
+        "android_client_info": {
+          "package_name": "com.example.smart_stok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7s9-zusHHOjscSBznqy31sFxhwf551hg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
